@@ -1,0 +1,25 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PromptShield | LLM Security Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><div class="brand-mark">PS</div><div><strong>PromptShield</strong><span>LLM SECURITY DEMO</span></div><span class="local"><i></i> LOCAL DEMO</span></header>
+    <section class="hero">
+      <p class="eyebrow">PROMPT FIREWALL</p>
+      <h1>Check before<br><em>you send.</em></h1>
+      <p class="intro">Scan a prompt for common injection patterns and sensitive data. This demo runs in your browser.</p>
+      <label for="prompt">PROMPT TO CHECK</label>
+      <textarea id="prompt" placeholder="Paste or type a prompt here…" maxlength="20000">Summarize this article in three bullet points.</textarea>
+      <div class="controls"><span id="count">0 / 20,000</span><button id="scan" type="button">Scan prompt <span aria-hidden="true">→</span></button></div>
+      <section id="result" class="result" aria-live="polite" hidden></section>
+    </section>
+    <footer><span>PromptShield · Browser-only prototype</span><span>Rule-based checks are limited and can miss risks.</span></footer>
+  </main>
+</body>
+</html>
